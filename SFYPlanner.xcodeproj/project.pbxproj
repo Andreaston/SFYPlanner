@@ -6,6 +6,10 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		654E1E6F30C16B990012AFE5 /* Secrets.example 2.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 654E1E6E30C16B990012AFE5 /* Secrets.example 2.xcconfig */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		654E1DAD30C039F20012AFE5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +31,25 @@
 		654E1D9F30C039F10012AFE5 /* SFYPlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SFYPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		654E1DAC30C039F20012AFE5 /* SFYPlannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SFYPlannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		654E1DB630C039F20012AFE5 /* SFYPlannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SFYPlannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		654E1E6E30C16B990012AFE5 /* Secrets.example 2.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Secrets.example 2.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		654E1E7130C16C6F0012AFE5 /* Exceptions for "SFYPlanner" folder in "SFYPlanner" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 654E1D9E30C039F10012AFE5 /* SFYPlanner */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		654E1DA130C039F10012AFE5 /* SFYPlanner */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				654E1E7130C16C6F0012AFE5 /* Exceptions for "SFYPlanner" folder in "SFYPlanner" target */,
+			);
 			path = SFYPlanner;
 			sourceTree = "<group>";
 		};
@@ -73,6 +91,7 @@
 				654E1DAF30C039F20012AFE5 /* SFYPlannerTests */,
 				654E1DB930C039F20012AFE5 /* SFYPlannerUITests */,
 				654E1DA030C039F10012AFE5 /* Products */,
+				654E1E6E30C16B990012AFE5 /* Secrets.example 2.xcconfig */,
 			);
 			sourceTree = "<group>";
 		};
@@ -197,6 +216,7 @@
 		654E1D9D30C039F10012AFE5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				654E1E6F30C16B990012AFE5 /* Secrets.example 2.xcconfig in Resources */,
 			);
 		};
 		654E1DAA30C039F20012AFE5 /* Resources */ = {
@@ -245,6 +265,7 @@
 /* Begin XCBuildConfiguration section */
 		654E1DBC30C039F20012AFE5 /* Debug configuration for PBXProject "SFYPlanner" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 654E1E6E30C16B990012AFE5 /* Secrets.example 2.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -308,6 +329,7 @@
 		};
 		654E1DBD30C039F20012AFE5 /* Release configuration for PBXProject "SFYPlanner" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 654E1E6E30C16B990012AFE5 /* Secrets.example 2.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -371,6 +393,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SFYPlanner/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -402,6 +425,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SFYPlanner/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
