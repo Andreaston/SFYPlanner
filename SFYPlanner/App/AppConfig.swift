@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+enum AppConfig {
+    static var todoistToken: String {
+        Bundle.main.object(forInfoDictionaryKey: "TodoistToken") as? String ?? ""
+    }
+}

@@ -6,3 +6,10 @@
 //
 
 import Foundation
+
+
+enum Secretos {
+    static var tokenTodoist: String {
+        Bundle.main.object(forInfoDictionaryKey: "TodoistToken") as? String ?? ""
+    }
+}

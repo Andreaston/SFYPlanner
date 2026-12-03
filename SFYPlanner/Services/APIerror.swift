@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+enum APIError: Error {
+    case missingToken
+    case invalidResponse
+    case http(Int)
+}
